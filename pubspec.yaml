@@ -1,0 +1,28 @@
+name: trading_game_mvp
+description: A minimal Flutter MVP for teaching day trading via gamified lessons and simulation.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  csv: ^5.0.0
+  path_provider: ^2.0.0
+  shared_preferences: ^2.0.0
+  fl_chart: ^0.55.1
+  candlesticks: ^0.1.9
+  path_provider: ^2.0.0
+  csv: ^5.0.0
+  share: ^2.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sample_day.csv
